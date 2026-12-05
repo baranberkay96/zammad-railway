@@ -1,5 +1,5 @@
 {
-  "name": "Zammad 7 Helpdesk and Ticketing",
+  "name": "Zammad Helpdesk and Ticketing",
   "description": "Email, chat and web tickets in one helpdesk. Open Zendesk alternative.",
   "category": "Other",
   "tags": [
@@ -1018,5 +1018,6 @@
         }
       }
     }
-  }
+  },
+  "idSeed": "Zammad 7 Helpdesk and Ticketing"
 }

@@ -1,10 +1,10 @@
-# Zammad 7 Helpdesk and Ticketing — Railway template spec
+# Zammad Helpdesk and Ticketing — Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Zammad 7 Helpdesk and Ticketing** (version label `7` = Zammad major; Zammad writes versions without a "v") |
+| Name | **Zammad Helpdesk and Ticketing** (version label `7` = Zammad major; Zammad writes versions without a "v") |
 | Description | Email, chat and web tickets in one helpdesk. Open Zendesk alternative. (70 chars) |
 | Category | Other |
 | Tags | zammad, helpdesk, ticketing, customer-support, live-chat, elasticsearch, postgres |
